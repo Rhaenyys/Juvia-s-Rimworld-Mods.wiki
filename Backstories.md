@@ -95,7 +95,7 @@ Warrior-in-training:
 
 Bastard:
 
-Starship Child:
+Noble Born:
 
 ### Adulthood:
 
