@@ -33,12 +33,20 @@ Adopted:
 # Betazoid
 ### Childhood:
 
+Empath:
+
 ### Adulthood:
+
+Ambassador:
 
 ## Orion
 ### Childhood:
 
+Slave:
+
 ### Adulthood:
+
+Exotic Dancer:
 
 ## Klingon
 ### Childhood:
