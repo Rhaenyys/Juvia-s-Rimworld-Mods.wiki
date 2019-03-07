@@ -1,15 +1,24 @@
 # Trill
-### Childhood
-### Adulthood
+### Childhood:
+
+### Adulthood:
+
 # Andorian
-### Childhood
-### Adulthood
+### Childhood:
+
+### Adulthood:
+
 # Betazoid
-### Childhood
-### Adulthood
+### Childhood:
+
+### Adulthood:
+
 ## Orion
-### Childhood
-### Adulthood
+### Childhood:
+
+### Adulthood:
+
 ## Klingon
-### Childhood
-### Adulthood
+### Childhood:
+
+### Adulthood:
