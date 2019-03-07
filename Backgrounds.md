@@ -26,20 +26,39 @@ Joined Trill:
 
 Adopted:
 
+Coma Child:
 
+Offworlder:
+
+Military Cadet:
 
 ### Adulthood:
+
+Honor Guard:
+
+Ice Cutter Operator:
+
+Hand Painter:
+
+Council Member:
 
 # Betazoid
 ### Childhood:
 
 Empath:
 
+Orphan:
+
+Noble Child:
+
+Thief:
+
 ### Adulthood:
 
 Ambassador:
 
-## Orion
+
+# Orion
 ### Childhood:
 
 Slave:
@@ -48,7 +67,7 @@ Slave:
 
 Exotic Dancer:
 
-## Klingon
+# Klingon
 
 ### Childhood:
 
@@ -57,3 +76,5 @@ Colony Child:
 ### Adulthood:
 
 Warrior:
+
+# Starfleet Officer
