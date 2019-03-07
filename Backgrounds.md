@@ -49,6 +49,11 @@ Slave:
 Exotic Dancer:
 
 ## Klingon
+
 ### Childhood:
 
+Colony Child:
+
 ### Adulthood:
+
+Warrior:
