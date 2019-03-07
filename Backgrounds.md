@@ -95,12 +95,29 @@ Warrior-in-training:
 
 Bastard:
 
-
-
-
+Starship Child:
 
 ### Adulthood:
 
 Warrior:
 
+Coward:
+
+Politician:
+
+Schemer:
+
 # Starfleet Officer
+Starship Captain:
+
+Starbase Commander:
+
+Tactical Officer:
+
+Security Officer:
+
+Command Officer:
+
+Science Officer:
+
+Engineering Officer:
