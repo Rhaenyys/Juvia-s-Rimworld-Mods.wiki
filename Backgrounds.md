@@ -43,6 +43,7 @@ Hand Painter:
 Council Member:
 
 # Betazoid
+
 ### Childhood:
 
 Empath:
@@ -57,21 +58,46 @@ Thief:
 
 Ambassador:
 
+Counsellor:
+
+Psychotic:
+
+Savant:
 
 # Orion
 ### Childhood:
 
 Slave:
 
+Outlaw:
+
+Crime Child:
+
+Refugee:
+
 ### Adulthood:
 
 Exotic Dancer:
+
+Crimelord:
+
+Majordomo:
+
+Grunt:
 
 # Klingon
 
 ### Childhood:
 
 Colony Child:
+
+Warrior-in-training:
+
+Bastard:
+
+
+
+
 
 ### Adulthood:
 
