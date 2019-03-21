@@ -1,2 +1,2 @@
 ### Starfleet DS9/VOY Uniforms
-_Description to be added later_
+A Starfleet uniform is required for any on-duty member of Starfleet. These uniforms give protection from heat, cold and minor physical damage. 
