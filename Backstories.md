@@ -156,7 +156,7 @@ Supremacist-born:
 
 Tal Shiar Agent: 
 
-Praetor:
+Exiled Tailor:
 
 Rebel:
 
