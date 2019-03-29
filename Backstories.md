@@ -122,3 +122,42 @@ Command Officer:
 Science Officer:
 
 Engineering Officer:
+
+# Vulcan
+### Childhood:
+Child of Logic:
+
+Aspiring Scientist:
+
+Child Genius: 
+
+Martial Arts Champion:
+
+### Adulthood:
+
+Renowned Scientist: 
+
+Monk:
+
+Diplomat:
+
+Chef:
+
+# Romulan
+### Childhood:
+Trainee Spy:
+
+Senator's Child:
+
+Gardener's Son: 
+
+Supremacist-born:
+### Adulthood:
+
+Tal Shiar Agent: 
+
+Praetor:
+
+Rebel:
+
+Xenobiologist:
