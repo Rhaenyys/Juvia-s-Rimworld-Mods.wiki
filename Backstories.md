@@ -149,9 +149,9 @@ Trainee Spy:
 
 Senator's Child:
 
-Gardener's Son: 
+Mine Child: 
 
-Supremacist-born:
+Prison Child:
 ### Adulthood:
 
 Tal Shiar Agent: 
