@@ -129,7 +129,7 @@ Child of Logic:
 
 Aspiring Scientist:
 
-Child Genius: 
+Aristic Genius: 
 
 Martial Arts Champion:
 
