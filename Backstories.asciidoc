@@ -17,15 +17,19 @@ Boosts Construction and Social
 ### Settler: 
 You are part of the effort to explore and colonise for the Trill.
 Boosts Shooting, Plants and Construction
+
 ### Veterinarian:
 You operated a small hospital for animals on your previous world and are very fond of animals.
 Boosts Animals and Social
+
 ### Architect:
 You are quite adept at planning and even building said buildings.
 Boosts Construction and Crafting
+
 ### Analyst:
 You studied hard during your childhood and became a renowned scientist.
 Boosts Intellectual and Crafting
+
 ### Joined Trill:
 
 # Andorian
