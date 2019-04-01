@@ -2,7 +2,7 @@
 ## Childhood:
 ### Lost Child:
 You lost your parents while on holiday. You learned the ropes of growing, talking, and building from your saviours, a pirate gang that took you on.
->**Boosts Social, Construction and Plants**>
+**Boosts Construction, Plants and Social**
 
 ### Engineering Prodigy:
 You have a distinct, innate ability for engineering, You also learned to coordinate with others in building projects.
@@ -31,6 +31,8 @@ You studied hard during your childhood and became a renowned scientist.
 Boosts Intellectual and Crafting
 
 ### Joined Trill:
+You studied fanatically during childhood and were rewarded with a Symbiont. You took the surname of said symbiont and now claim the knowledge and memories of the symbiont's previous hosts.
+*Boosts Social, Construction and Intellectual
 
 # Andorian
 
