@@ -28,11 +28,11 @@ You are quite adept at planning and even building said buildings.
 
 ### Analyst:
 You studied hard during your childhood and became a renowned scientist.
-Boosts Intellectual and Crafting
+**Boosts Intellectual and Crafting**
 
 ### Joined Trill:
 You studied fanatically during childhood and were rewarded with a Symbiont. You took the surname of said symbiont and now claim the knowledge and memories of the symbiont's previous hosts.
-*Boosts Social, Construction and Intellectual
+**Boosts Social, Construction and Intellectual**
 
 # Andorian
 
