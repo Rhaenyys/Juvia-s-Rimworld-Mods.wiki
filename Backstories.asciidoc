@@ -1,169 +1,170 @@
 # Trill
 ## Childhood:
-###Lost Child:
+### Lost Child:
 You lost your parents while on holiday. You learned the ropes of growing, talking, and building from your saviours, a pirate gang that took you on.
-Boosts Socialk, Construction and Plants
-###Engineering Prodigy:
+Boosts Social, Construction and Plants
+### Engineering Prodigy:
 You have a distinct, innate ability for engineering, You also learned to coordinate with others in building projects.
 Boosts Construction and Social
-###Street Urchin:
+### Street Urchin:
 
-###Symbiont Hopeful:
+### Symbiont Hopeful:
 
 ## Adulthood:
 
-###Settler: 
+### Settler: 
 You are part of the effort to explore and colonise for the Trill.
 Boosts Shooting, Plants and Construction
-###Veterinarian:
+### Veterinarian:
 You operated a small hospital for animals on your previous world and are very fond of animals.
 Boosts Animals and Social
-###Architect:
+### Architect:
 You are quite adept at planning and even building said buildings.
 Boosts Construction and Crafting
-###Analyst:
+### Analyst:
 You studied hard during your childhood and became a renowned scientist.
 Boosts Intellectual and Crafting
-###Joined Trill:
+### Joined Trill:
 
 # Andorian
 
 ## Childhood:
 
-###Adopted:
+### Adopted:
 
-###Coma Child:
+### Coma Child:
 
-###Offworlder:
+### Offworlder:
 
-###Military Cadet:
+### Military Cadet:
 
 ## Adulthood:
 
-###Honor Guard:
+### Honor Guard:
 
-###Ice Cutter Operator:
+### Ice Cutter Operator:
 
-###Hand Painter:
+### Hand Painter:
 
-###Council Member:
+### Council Member:
 
 # Betazoid
 
 ## Childhood:
 
-###Empath:
+### Empath:
 
-###Orphan:
+### Orphan:
 
-###Noble Child:
+### Noble Child:
 
-###Thief:
+### Thief:
 
 ## Adulthood:
 
-###Ambassador:
+### Ambassador:
 
-###Counselor:
+### Counselor:
 
-###Psychotic:
+### Psychotic:
 
-###Savant:
+### Savant:
 
 # Orion
 ## Childhood:
 
-###Slave:
+### Slave:
 
-###Outlaw:
+### Outlaw:
 
-###Crime Child:
+### Crime Child:
 
-###Refugee:
+### Refugee:
 
 ## Adulthood:
 
-###Exotic Dancer:
+### Exotic Dancer:
 
-###Crimelord:
+### Crimelord:
 
-###Majordomo:
+### Majordomo:
 
-###Grunt:
+### Grunt:
 
 # Klingon
 
 ## Childhood:
 
-###Colony Child:
+### Colony Child:
 
-###Warrior-in-training:
+### Warrior-in-training:
 
-###Bastard:
+### Bastard:
 
-###Noble Born:
+### Noble Born:
 
 ## Adulthood:
 
-###Warrior:
+### Warrior:
 
-###Coward:
+### Coward:
 
-###Politician:
+### Politician:
 
-###Schemer:
+### Schemer:
 
 # Starfleet Officer
 ## Adulthood
-###Starship Captain:
+### Starship Captain:
 
-###Starbase Commander:
+### Starbase Commander:
 
-###Tactical Officer:
+### Tactical Officer:
 
-###Security Officer:
+### Security Officer:
 
-###Command Officer:
+### Command Officer:
 
-###Science Officer:
+### Science Officer:
 
-###Engineering Officer:
+### Engineering Officer:
 
 # Vulcan
 ## Childhood:
-###Child of Logic:
+### Child of Logic:
 
-###Aspiring Scientist:
+### Aspiring Scientist:
 
-###Aristic Genius: 
+### Artistic Genius: 
 
-###Martial Arts Champion:
+### Martial Arts Champion:
 
 ## Adulthood:
 
-###Renowned Scientist: 
+### Renowned Scientist: 
 
-###Monk:
+### Monk:
 
-###Diplomat:
+### Diplomat:
 
-###Chef:
+### Chef:
 
 # Romulan
 ## Childhood:
-###Trainee Spy:
+### Trainee Spy:
 
-###Senator's Child:
+### Senator's Child:
 
-###Mine Child: 
+### Mine Child: 
 
-###Prison Child:
+### Prison Child:
+
 ## Adulthood:
 
-###Tal Shiar Agent: 
+### Tal Shiar Agent: 
 
-###Exiled Tailor:
+### Exiled Tailor:
 
-###Rebel:
+### Rebel:
 
-###Xenobiologist:
+### Xenobiologist:
