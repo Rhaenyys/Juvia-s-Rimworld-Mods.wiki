@@ -3,9 +3,11 @@
 ### Lost Child:
 You lost your parents while on holiday. You learned the ropes of growing, talking, and building from your saviours, a pirate gang that took you on.
 Boosts Social, Construction and Plants
+
 ### Engineering Prodigy:
 You have a distinct, innate ability for engineering, You also learned to coordinate with others in building projects.
 Boosts Construction and Social
+
 ### Street Urchin:
 
 ### Symbiont Hopeful:
