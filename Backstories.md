@@ -1,23 +1,29 @@
 # Trill
 ### Childhood:
 Lost Child:
-
+You lost your parents while on holiday. You learned the ropes of growing, talking, and building from your saviours, a pirate gang that took you on.
+Boosts Socialk, Construction and Plants
 Engineering Prodigy:
-
-Street Urchin: 
+You have a distinct, innate ability for engineering, You also learned to coordinate with others in building projects.
+Boosts Construction and Social
+Street Urchin:
 
 Symbiont Hopeful:
 
 ### Adulthood:
 
 Settler: 
-
+You are part of the effort to explore and colonise for the Trill.
+Boosts Shooting, Plants and Construction
 Veterinarian:
-
+You operated a small hospital for animals on your previous world and are very fond of animals.
+Boosts Animals and Social
 Architect:
-
+You are quite adept at planning and even building said buildings.
+Boosts Construction and Crafting
 Analyst:
-
+You studied hard during your childhood and became a renowned scientist.
+Boosts Intellectual and Crafting
 Joined Trill:
 
 # Andorian
