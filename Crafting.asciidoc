@@ -1,2 +1,13 @@
+# Crafting Benches
 ## Replicator
 Once researched and built, this crafting bench can be used to convert silver and large amounts of electricity into matter. Currently it can only make food, bricks and steel.
+
+# Crafting Recipes
+
+## Clothing
+
+## Weapons
+
+## Food
+
+## Power
