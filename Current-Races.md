@@ -1,3 +1,5 @@
+# Humanoid
+
 ## Trill
 The Trill originate from the planet Trill. There are two main types of Trill: Joined and Unjoined. The major difference between the two is that Joined Trill are in a symbiotic connection with a Symbiont. These Symbionts travel from host to host at the end of a host's life. It then passes on all of the previous host's memories and therefore skills into the current host. Removing a Symbiont from a Joined Trill will result in the death of the host.
 
@@ -28,3 +30,8 @@ The Klingon species is a ferocious traditionalist species from the planet Qo'NoS
 ## Vulcan
 The Vulcan species is
 ## Romulan
+
+# Animal
+
+## Tribble
+Tribbles are an extremely fast breeding animal from Iota Geminorium IV. Similar in appearance to balls of fluff, if left unchecked by predators and their environment they will rapidly breed through asexual reproduction until they consume all edible food sources on the planet. This has led to them being outlawed in many places. They are a very attainable food source however.
